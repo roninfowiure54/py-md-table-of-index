@@ -16,3 +16,6 @@ Run: `python src/toc.py`
 
 ---
 *Released under the MIT License by nxtdy2020rr.*
+
+---
+*Released under the MIT License by jocck96.*
